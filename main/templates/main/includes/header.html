@@ -1,0 +1,19 @@
+{% load static %}
+
+<header class="container-fluid">
+<div class="logo">
+    <a href="">
+        <img src="{% static 'main/img/logotip4.png' %}" alt="logo">
+        <span>ITUNIVERSE</span>
+    </a>
+</div>
+    <div class="header-content">
+        <nav class="nav-links">
+            <a href="{% url 'home' %}">Главная страница</a>
+            <a href="{% url 'about' %}">Страница о нас</a>
+            <a href="{% url 'contacts' %}">Страница Контакты</a>
+            <a href="#">Страница сообщение</a>
+        </nav>
+    </div>
+    <div class="auth-button"><a href="{% url 'user_db_home' %}">Вход</a></div>
+</header>

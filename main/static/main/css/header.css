@@ -1,0 +1,96 @@
+header {
+    background: #212529;
+    padding: 15px 0;
+    width: 100%;
+    display: flex;
+    justify-content: center; /* Центрируем внутренний контейнер */
+    align-items: center;
+    color: #fff;
+    position: relative; /* Изолируем шапку */
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%; /* Ширина контейнера шапки */
+    max-width: 1200px; /* Максимальная ширина шапки */
+    margin: 0 auto; /* Центрируем шапку по горизонтали */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 0; /* Убираем излишний отступ */
+}
+
+.logo a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    max-width: 50px;
+    height: auto;
+}
+
+.logo span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex: 1;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: palevioletred;
+}
+
+.auth-button {
+    margin-right: 0; /* Убираем излишний отступ */
+}
+
+.auth-button a {
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.auth-button a:hover {
+    background: palevioletred;
+    color: #212529;
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .auth-button {
+        margin-top: 10px;
+    }
+}
